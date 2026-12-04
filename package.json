@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.0.7",
-    "postcss": "^8.5.23",
+    "postcss": "^8.5.24",
     "prettier": "3.6.2",
     "vite": "^8.1.6",
     "vite-plugin-monkey": "^8.0.6"
